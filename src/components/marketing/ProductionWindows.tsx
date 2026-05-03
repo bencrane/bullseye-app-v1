@@ -10,7 +10,7 @@ export default function ProductionWindows() {
         <div className="lg:col-span-5">
           <h2 className="text-3xl font-bold text-white mb-6">Reserved Capacity</h2>
           <p className="text-zinc-400 mb-6 leading-relaxed">
-            When you partner with Bullseye, you aren't buying a service—you are pre-paying to spin up our production plant. This reserves dedicated capacity on our outreach infrastructure (direct mail, IVR, cold calling floors), ensuring your sales team is fed consistently on a strict schedule.
+            When you partner with Bullseye, you aren't buying a service—you are securing dedicated outreach capacity. This reserves pipeline volume on our infrastructure (direct mail, IVR, cold calling floors), ensuring your sales team is fed consistently on a strict schedule.
           </p>
           <p className="text-zinc-400 leading-relaxed mb-8">
             You dictate the volume required to hit your growth targets, and we lock in the delivery window.

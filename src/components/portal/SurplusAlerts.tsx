@@ -25,7 +25,7 @@ export default function SurplusAlerts() {
       <p className="text-sm text-zinc-400 mb-6">
         {claimed 
           ? "Surplus claimed. 12 additional allocations have been added to your queue at the locked-in price."
-          : "The plant is producing 12 extra signals in your active slice this hour. You have first right of refusal to claim this surplus at your current fixed rate."
+          : "Our infrastructure is generating 12 extra transfers in your active territory this hour. You have first right of refusal to claim this volume at your current fixed rate."
         }
       </p>
 
