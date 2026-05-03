@@ -58,11 +58,11 @@ export default function UnitCalculator() {
             {bridgesRequired > 0 ? bridgesRequired.toLocaleString() : "0"}
           </div>
           <p className="text-zinc-500 font-mono text-sm uppercase tracking-widest mb-12">
-            Dedicated Bridges (Transfers) Required
+            Dedicated Transfers Required
           </p>
 
           <Link 
-            href="/provisioning"
+            href="/portal/provisioning"
             className="bg-white text-black font-bold py-4 px-10 uppercase tracking-widest text-sm hover:bg-zinc-200 transition-colors flex items-center justify-center gap-2"
           >
             Provision This Capacity <ArrowRight className="w-4 h-4" />

@@ -49,7 +49,7 @@ export default function ExecutionTerminal({ state, onBack }: Props) {
           <div className="flex justify-between items-end mb-4 relative z-10">
             <div>
               <label className="block text-xs text-zinc-500 uppercase tracking-widest mb-1">
-                Production Velocity Command (PPL)
+                Priority Routing Override (PPL)
               </label>
               {isLowPriority ? (
                 <div className="text-xs text-amber-500 uppercase flex items-center gap-2">
@@ -100,7 +100,7 @@ export default function ExecutionTerminal({ state, onBack }: Props) {
         </div>
       </div>
 
-      {/* Lock Execution & Hedge */}
+      {/* Lock Execution & Capital Protection */}
       <div className="mt-8 pt-6 border-t border-zinc-800">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-end">
           <div>
@@ -109,15 +109,12 @@ export default function ExecutionTerminal({ state, onBack }: Props) {
               ${capitalRequired.toLocaleString()}
             </div>
             
-            {/* The Hedge */}
-            <div className="space-y-2">
-              <div className="flex items-start gap-2 text-xs text-zinc-400">
-                <ShieldCheck className="w-4 h-4 text-emerald-500 shrink-0" />
-                <span><strong className="text-zinc-300">Capital Protection:</strong> 100% Refundable on Undelivered Allocations.</span>
-              </div>
-              <div className="flex items-start gap-2 text-xs text-zinc-400">
-                <RefreshCw className="w-4 h-4 text-emerald-500 shrink-0" />
-                <span><strong className="text-zinc-300">Continuity Clause:</strong> Automatic Roll to Next Production Window (Optional).</span>
+            {/* Capital Protection */}
+            <div className="flex-1 bg-black p-4 border border-zinc-800 flex items-start gap-3">
+              <ShieldCheck className="w-5 h-5 text-emerald-500 mt-0.5 shrink-0" />
+              <div>
+                <span className="text-white font-bold block mb-1">Volume Fulfillment Guarantee</span>
+                <span className="text-zinc-500 text-xs">System guarantees volume delivery or capital returned at T-90.</span>
               </div>
             </div>
           </div>

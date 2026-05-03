@@ -22,10 +22,10 @@ export default function CapacityManagement({ pplBid, setPplBid, daysToFill }: Pr
         <div className="flex justify-between items-end mb-4">
           <div>
             <label className="block text-xs text-zinc-500 uppercase tracking-widest mb-1">
-              Velocity Dial (PPL Override)
+              Priority Level (Target Fulfillment Rate)
             </label>
             <div className={`text-xs uppercase tracking-widest ${isAccelerated ? 'text-emerald-500' : 'text-zinc-400'}`}>
-              {isAccelerated ? "Acceleration Active" : "Standard Priority"}
+              {isAccelerated ? "High Priority Routing" : "Standard Priority"}
             </div>
           </div>
           <div className="text-2xl text-white font-mono">
@@ -44,7 +44,7 @@ export default function CapacityManagement({ pplBid, setPplBid, daysToFill }: Pr
         />
 
         <div className="flex justify-between items-center mt-6 pt-6 border-t border-zinc-900">
-          <span className="text-xs text-zinc-500 uppercase tracking-widest">Adjusted Delivery Window</span>
+          <span className="text-xs text-zinc-500 uppercase tracking-widest">Estimated Time to Completion</span>
           <motion.span 
             key={daysToFill}
             initial={{ scale: 1.1, color: "#ffffff" }}

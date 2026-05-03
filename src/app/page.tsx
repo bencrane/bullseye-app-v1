@@ -40,7 +40,7 @@ export default function TerminalPage() {
             BULLSEYE
           </h1>
           <p className="text-xs text-zinc-500 tracking-widest font-mono uppercase mt-1">
-            Market Infrastructure Node 01
+            Revenue Infrastructure Cluster 01
           </p>
         </div>
         <div className="text-right">
@@ -129,14 +129,14 @@ export default function TerminalPage() {
             )}
           </section>
 
-          {/* Panel 2: Velocity Dial & Lock (Gated) */}
+          {/* Panel 2: Priority Routing & Lock (Gated) */}
           <div className={`transition-opacity duration-700 ${isUnlocked ? 'opacity-100' : 'opacity-20 pointer-events-none filter blur-sm'}`}>
             <section className="border border-zinc-800 bg-zinc-950 p-6 mb-8 relative overflow-hidden">
               {isForwardLocked && (
                 <div className="absolute inset-0 bg-emerald-900/10 pointer-events-none border border-emerald-500/30"></div>
               )}
               <h2 className="text-xs uppercase tracking-widest text-zinc-400 mb-6 font-mono border-b border-zinc-800 pb-2">
-                02 // Market Velocity Control
+                02 // Priority Routing Control
               </h2>
 
               <div className="mb-8">
@@ -222,7 +222,7 @@ export default function TerminalPage() {
             <div className="p-4 border-b border-zinc-800 flex justify-between items-center bg-zinc-950">
               <h2 className="text-xs uppercase tracking-widest text-zinc-400 font-mono flex items-center gap-2">
                 <Activity className="w-4 h-4" />
-                Live Market Ticker
+                Live Intent Feed
               </h2>
               <div className="text-xs font-mono text-zinc-600">
                 Active Allocations: <span className="text-emerald-500">{activeAllocations}</span>

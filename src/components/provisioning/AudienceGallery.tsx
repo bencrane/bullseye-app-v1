@@ -15,7 +15,7 @@ const DUMMY_SLICES = [
     id: "tx-motor",
     name: "Tier 1: Texas Motor Carriers",
     density: 2450,
-    velocity: "12-18",
+    timeToFill: "12-18",
     safetyDelta: "HIGH",
     desc: "O/O and small fleets (1-5 units) with active MC numbers operating intra/inter-state.",
   },
@@ -23,7 +23,7 @@ const DUMMY_SLICES = [
     id: "fl-roofing",
     name: "Tier 2: FL Coastal Roofing",
     density: 1820,
-    velocity: "25-40",
+    timeToFill: "25-40",
     safetyDelta: "MEDIUM",
     desc: "Licensed roofing contractors in coastal impact zones with $1M+ gross receipts.",
   },
@@ -31,7 +31,7 @@ const DUMMY_SLICES = [
     id: "ny-hvac",
     name: "Tier 1: NY/NJ Commercial HVAC",
     density: 890,
-    velocity: "5-10",
+    timeToFill: "5-10",
     safetyDelta: "CRITICAL",
     desc: "Union/Non-union commercial HVAC installers focusing on high-rise retrofits.",
   },
@@ -39,7 +39,7 @@ const DUMMY_SLICES = [
     id: "ca-solar",
     name: "Tier 3: CA Solar Installers",
     density: 4100,
-    velocity: "40-60",
+    timeToFill: "40-60",
     safetyDelta: "LOW",
     desc: "Residential solar installation companies heavily impacted by NEM 3.0 policy shifts.",
   },
@@ -91,8 +91,8 @@ export default function AudienceGallery({ state, setState, onComplete }: Props) 
                   <span className="text-zinc-300">{slice.density.toLocaleString()} units</span>
                 </div>
                 <div>
-                  <span className="text-zinc-600 block text-[10px]">VELOCITY RANGE</span>
-                  <span className="text-zinc-300">{slice.velocity} days</span>
+                  <span className="text-zinc-600 block text-[10px]">TIME TO FULFILLMENT</span>
+                  <span className="text-zinc-300">{slice.timeToFill} days</span>
                 </div>
                 <div className="col-span-2 flex items-center gap-1 mt-1">
                   <ShieldAlert className="w-3 h-3 text-amber-500" />

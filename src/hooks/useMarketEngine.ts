@@ -26,7 +26,7 @@ export function useMarketEngine(config: EngineConfig) {
   
   const [activeAllocations, setActiveAllocations] = useState(0);
 
-  // Velocity Math: Days to Fill = Goal / (PPL * Yield) * Calibration
+  // Fulfillment Math: Days to Fill = Goal / (PPL * Yield) * Calibration
   const effectiveVelocity = config.pplBid > 0 && config.yieldRate > 0 
     ? (config.pplBid * config.yieldRate)
     : 0;

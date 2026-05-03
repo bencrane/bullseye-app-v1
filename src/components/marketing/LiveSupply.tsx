@@ -20,7 +20,7 @@ export default function LiveSupply() {
             <Activity className="w-4 h-4" />
             Live Intent Detection
           </div>
-          <h2 className="text-3xl font-bold text-white mb-6">The Ore is in the Mountain.</h2>
+          <h2 className="text-3xl font-bold text-white mb-6">The Pipeline Exists. We Route It To You.</h2>
           <p className="text-zinc-400 leading-relaxed mb-6">
             Our proprietary infrastructure continuously scans the market, identifying high-value targets exhibiting acute intent signals. We don't build your pipeline from scratch; we route an existing, active reservoir directly to your floor.
           </p>

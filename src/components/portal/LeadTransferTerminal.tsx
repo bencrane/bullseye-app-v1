@@ -1,10 +1,10 @@
 "use client";
 
 import { MarketSignal } from "@/hooks/useMarketEngine";
-import { Phone, FileText, AlertTriangle } from "lucide-react";
+import { Phone, Calendar, CheckCircle, XCircle } from "lucide-react";
 import { useEffect, useState } from "react";
 
-export default function BridgeInbox({ signals }: { signals: MarketSignal[] }) {
+export default function LeadTransferTerminal({ signals }: { signals: MarketSignal[] }) {
   const [now, setNow] = useState(Date.now());
 
   useEffect(() => {
@@ -16,8 +16,8 @@ export default function BridgeInbox({ signals }: { signals: MarketSignal[] }) {
     <div className="border border-zinc-800 bg-[#050505] p-6 h-[600px] flex flex-col">
       <div className="flex justify-between items-center mb-6">
         <div>
-          <h2 className="text-xl font-bold text-white">Bridge Inbox</h2>
-          <p className="text-xs text-zinc-500 uppercase tracking-widest mt-1">Live Intent Transfers</p>
+          <h2 className="text-xl font-bold text-white">Lead Transfer Terminal</h2>
+          <p className="text-xs text-zinc-500 uppercase tracking-widest mt-1">Incoming Transfers</p>
         </div>
         <div className="flex items-center gap-2 text-xs text-emerald-500 bg-emerald-950/20 border border-emerald-900/50 px-2 py-1">
           <span className="relative flex h-2 w-2">
@@ -37,23 +37,27 @@ export default function BridgeInbox({ signals }: { signals: MarketSignal[] }) {
               >
                 <div className="flex justify-between items-start">
                   <div>
-                    <span className="text-emerald-500 text-sm font-bold block mb-1">{signal.id}</span>
-                    <span className="text-xs text-zinc-500 uppercase tracking-widest">Est LTV: ${signal.estimatedValue.toLocaleString()}</span>
+                    <span className="text-emerald-500 text-sm font-bold block mb-1">Lead Profile & Intent Trigger</span>
+                    <span className="text-xs text-zinc-500 uppercase tracking-widest">Trigger: 14-Day Insurance Lapse | LTV: ${signal.estimatedValue.toLocaleString()}</span>
                   </div>
-                  <div className="text-xs text-zinc-400 font-mono">
+                  <div className="text-xs text-zinc-400 font-mono text-right">
+                    Transferred<br/>
                     {secondsAgo}s ago
                   </div>
                 </div>
                 
                 <div className="flex gap-2">
                   <button className="flex-1 flex items-center justify-center gap-2 bg-zinc-900 hover:bg-zinc-800 text-zinc-300 text-xs py-2 uppercase tracking-widest transition-colors">
-                    <Phone className="w-3 h-3" /> Call
+                    <Phone className="w-3 h-3" /> Contacted
                   </button>
                   <button className="flex-1 flex items-center justify-center gap-2 bg-zinc-900 hover:bg-zinc-800 text-zinc-300 text-xs py-2 uppercase tracking-widest transition-colors">
-                    <FileText className="w-3 h-3" /> Quote
+                    <Calendar className="w-3 h-3" /> Meeting Scheduled
                   </button>
-                  <button className="w-10 flex items-center justify-center bg-amber-950/20 hover:bg-amber-950/40 border border-amber-900/50 text-amber-500 transition-colors">
-                    <AlertTriangle className="w-3 h-3" />
+                  <button className="w-10 flex items-center justify-center bg-emerald-950/20 hover:bg-emerald-950/40 border border-emerald-900/50 text-emerald-500 transition-colors">
+                    <CheckCircle className="w-3 h-3" />
+                  </button>
+                  <button className="w-10 flex items-center justify-center bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-zinc-500 transition-colors">
+                    <XCircle className="w-3 h-3" />
                   </button>
                 </div>
               </div>

@@ -45,7 +45,7 @@ export default function ProvisioningPage() {
         <div>
           <h1 className="text-xl font-bold tracking-widest text-zinc-300 flex items-center gap-2">
             <Server className="w-5 h-5 text-emerald-500" />
-            PROVISIONING NODE
+            PROVISIONING TERMINAL
           </h1>
           <p className="text-xs text-zinc-500 tracking-widest font-mono uppercase mt-1">
             Infrastructure Setup Protocol

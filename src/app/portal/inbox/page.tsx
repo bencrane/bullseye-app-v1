@@ -1,6 +1,6 @@
 "use client";
 
-import BridgeInbox from "@/components/portal/BridgeInbox";
+import LeadTransferTerminal from "@/components/portal/LeadTransferTerminal";
 import { useMarketEngine } from "@/hooks/useMarketEngine";
 
 export default function InboxPage() {
@@ -20,7 +20,7 @@ export default function InboxPage() {
       </header>
 
       <div className="flex-1">
-        <BridgeInbox signals={signals} />
+        <LeadTransferTerminal signals={signals} />
       </div>
     </div>
   );

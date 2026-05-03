@@ -8,9 +8,9 @@ export default function PortalSidebar() {
   const pathname = usePathname();
 
   const links = [
-    { href: "/portal", label: "Command Center", icon: <LayoutGrid className="w-4 h-4" /> },
-    { href: "/portal/inbox", label: "Bridge Inbox", icon: <MessageSquare className="w-4 h-4" /> },
-    { href: "/provisioning", label: "New Allocation", icon: <TerminalSquare className="w-4 h-4" /> },
+    { href: "/portal", label: "Revenue Infrastructure", icon: <LayoutGrid className="w-4 h-4" /> },
+    { href: "/portal/inbox", label: "Lead Transfers", icon: <MessageSquare className="w-4 h-4" /> },
+    { href: "/portal/provisioning", label: "New Capacity", icon: <TerminalSquare className="w-4 h-4" /> },
     { href: "/portal/logs", label: "Capital Logs", icon: <FileText className="w-4 h-4" /> },
   ];
 
@@ -51,7 +51,7 @@ export default function PortalSidebar() {
 
       <div className="p-6 border-t border-zinc-900 text-xs text-zinc-600">
         <p>SESSION_ID: 8F2C-65D8</p>
-        <p>NODE: US-EAST-1</p>
+        <p>CLUSTER: US-EAST-1</p>
       </div>
     </aside>
   );

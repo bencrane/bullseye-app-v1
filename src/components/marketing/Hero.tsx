@@ -23,17 +23,17 @@ export default function Hero() {
         </div>
         
         <h1 className="text-5xl lg:text-7xl font-bold tracking-tight text-white mb-8 leading-tight">
-          Stop Guessing Your <br />
-          <span className="text-zinc-500">Quarterly Growth.</span>
+          Inconsistent pipeline <br />
+          <span className="text-zinc-500">kills growth.</span>
         </h1>
         
         <p className="text-lg lg:text-xl text-zinc-400 max-w-2xl mb-12 leading-relaxed">
-          Provision a dedicated revenue pipeline. Secure your market share with guaranteed delivery windows and pre-vetted intent signals flowing directly to your sales floor.
+          The Solution: Dedicated Outbound Capacity. Secure your market share with guaranteed volume fulfillment and high-intent transfers flowing directly to your sales floor.
         </p>
         
         <div className="flex flex-col sm:flex-row items-center gap-6">
           <Link 
-            href="/provisioning"
+            href="/portal/provisioning"
             className="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-black py-4 px-8 font-bold uppercase tracking-widest text-sm transition-all flex items-center justify-center gap-2"
           >
             Request Allocation <ChevronRight className="w-4 h-4" />

@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import BridgeInbox from "@/components/portal/BridgeInbox";
-import AllocationMonitor from "@/components/portal/AllocationMonitor";
+import LeadTransferTerminal from "@/components/portal/LeadTransferTerminal";
+import FulfillmentStatus from "@/components/portal/FulfillmentStatus";
 import CapacityManagement from "@/components/portal/CapacityManagement";
 import SurplusAlerts from "@/components/portal/SurplusAlerts";
 import { useMarketEngine } from "@/hooks/useMarketEngine";
@@ -10,7 +10,7 @@ import { useMarketEngine } from "@/hooks/useMarketEngine";
 export default function PortalDashboard() {
   // Hardcoded state for the prototype demo
   const initialCapital = 150000;
-  const totalBridgesRequired = 267;
+  const totalCapacityRequired = 267;
   
   const [pplBid, setPplBid] = useState(800);
 
@@ -25,8 +25,8 @@ export default function PortalDashboard() {
     <div className="p-8 max-w-7xl mx-auto space-y-8 font-mono">
       <header className="flex justify-between items-end border-b border-zinc-900 pb-6">
         <div>
-          <h1 className="text-3xl font-bold text-white tracking-tight">Command Center</h1>
-          <p className="text-sm text-zinc-500 mt-2">Operational view for TIER_1_HVAC Allocation.</p>
+          <h1 className="text-3xl font-bold text-white tracking-tight">Revenue Infrastructure</h1>
+          <p className="text-sm text-zinc-500 mt-2">Operational view for TIER_1_HVAC Capacity.</p>
         </div>
         <div className="text-right">
           <p className="text-[10px] text-emerald-500 uppercase tracking-widest mb-1">System Status</p>
@@ -42,16 +42,16 @@ export default function PortalDashboard() {
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-8">
         {/* Left Column: Inbox (Module A) */}
         <div className="xl:col-span-7">
-          <BridgeInbox signals={signals} />
+          <LeadTransferTerminal signals={signals} />
         </div>
 
         {/* Right Column: Monitors & Controls */}
         <div className="xl:col-span-5 space-y-8 flex flex-col h-[600px]">
           {/* Module B */}
           <div className="flex-1">
-            <AllocationMonitor 
+            <FulfillmentStatus 
               activeAllocations={142 + activeAllocations} // Base + live engine increments
-              totalRequired={totalBridgesRequired} 
+              totalRequired={totalCapacityRequired} 
               capitalDeployed={initialCapital} 
             />
           </div>

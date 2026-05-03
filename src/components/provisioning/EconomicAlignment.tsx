@@ -136,7 +136,7 @@ export default function EconomicAlignment({ state, setState, onComplete, onBack 
             >
               <h3 className="text-xs text-emerald-500 uppercase tracking-widest mb-2">Allocation Load Derived</h3>
               <div className="text-4xl text-white font-bold mb-2">
-                {bridgesRequired.toLocaleString()} <span className="text-lg text-zinc-500">BRIDGES REQUIRED</span>
+                {bridgesRequired.toLocaleString()} <span className="text-lg text-zinc-500">TRANSFERS REQUIRED</span>
               </div>
               <p className="text-xs text-zinc-400">
                 To reach ${Number(localTarget).toLocaleString()} Target Revenue at {localClose}% yield.
