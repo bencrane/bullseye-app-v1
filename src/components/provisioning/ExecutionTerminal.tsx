@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { ProvisioningState } from "@/app/provisioning/page";
+import { ProvisioningState } from "@/app/portal/provisioning/page";
 import { ArrowLeft, ShieldCheck, RefreshCw, Zap } from "lucide-react";
 import { useMarketEngine } from "@/hooks/useMarketEngine";
 

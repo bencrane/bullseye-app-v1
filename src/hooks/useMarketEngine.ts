@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-export type SignalState = 'PENDING' | 'PROVISIONED';
+export type SignalState = 'PENDING' | 'ALLOCATED';
 
 export interface MarketSignal {
   id: string;
@@ -18,10 +18,10 @@ export interface EngineConfig {
 export function useMarketEngine(config: EngineConfig) {
   // Initialize with 6 static signals to avoid "staggering" in
   const [signals, setSignals] = useState<MarketSignal[]>([
-    { id: 'PRD-7377', timestamp: Date.now() - 120000, estimatedValue: 20748, state: 'PROVISIONED' },
-    { id: 'PRD-9950', timestamp: Date.now() - 300000, estimatedValue: 35931, state: 'PROVISIONED' },
-    { id: 'PRD-8096', timestamp: Date.now() - 600000, estimatedValue: 41570, state: 'PROVISIONED' },
-    { id: 'PRD-9924', timestamp: Date.now() - 900000, estimatedValue: 9229, state: 'PROVISIONED' },
+    { id: 'PRD-7377', timestamp: Date.now() - 120000, estimatedValue: 20748, state: 'ALLOCATED' },
+    { id: 'PRD-9950', timestamp: Date.now() - 300000, estimatedValue: 35931, state: 'ALLOCATED' },
+    { id: 'PRD-8096', timestamp: Date.now() - 600000, estimatedValue: 41570, state: 'ALLOCATED' },
+    { id: 'PRD-9924', timestamp: Date.now() - 900000, estimatedValue: 9229, state: 'ALLOCATED' },
   ]);
   
   const [activeAllocations, setActiveAllocations] = useState(0);
@@ -52,7 +52,7 @@ export function useMarketEngine(config: EngineConfig) {
         id: `PRD-${Math.floor(1000 + Math.random() * 9000)}`,
         timestamp: Date.now(),
         estimatedValue: Math.floor(5000 + Math.random() * 45000),
-        state: 'PROVISIONED',
+        state: 'ALLOCATED',
       };
 
       setSignals(prev => {

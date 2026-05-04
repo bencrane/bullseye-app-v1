@@ -19,7 +19,6 @@ export default function TerminalPage() {
   const { signals, daysToFill, activeAllocations } = useMarketEngine({
     goal,
     pplBid,
-    isForwardLocked,
     yieldRate,
   });
 

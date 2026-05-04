@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ProvisioningState } from "@/app/provisioning/page";
+import { ProvisioningState } from "@/app/portal/provisioning/page";
 import { Calculator, ArrowLeft, ArrowRight, Check } from "lucide-react";
 
 interface Props {

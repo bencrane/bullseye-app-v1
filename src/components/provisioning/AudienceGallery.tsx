@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ProvisioningState } from "@/app/provisioning/page";
+import { ProvisioningState } from "@/app/portal/provisioning/page";
 import { Activity, ShieldAlert, Cpu } from "lucide-react";
 
 interface Props {
